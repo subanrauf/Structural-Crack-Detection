@@ -1,1 +1,26 @@
+# Structural Crack Detection
 
+An AI-powered structural health monitoring system that detects, segments, and quantifies surface cracks in images and videos using quantized Edge U-Net TensorFlow Lite models and an interactive Gradio web interface.
+
+## Key Features
+* **Image & Video Inspection:** Upload structural images or `.mp4` videos for automated pixel-level crack segmentation.
+* **CLAHE Preprocessing:** Enhances surface contrast in LAB color space to highlight hairline fractures under varying lighting conditions.
+* **Severity Quantification:** Calculates crack area percentage, skeletonized length, and maximum crack width to classify structural status (`HEALTHY / SAFE`, `MINOR HAIRLINE CRACK`, `MODERATE STRUCTURAL FAULT`, or `CRITICAL STRUCTURAL HAZARD`).
+* **Edge-Optimized Inference:** Uses FP16 and INT8 quantized `.tflite` models for fast, lightweight local execution.
+
+## Repository Structure
+
+```text
+Structural-Crack-Detection/
+├── model/
+│   ├── edge_unet_fp16.tflite
+│   └── edge_unet_int8.tflite
+├── notebook/
+│   └── AI&ML_OEL_Lab14_Structural_Crack_Pipeline.ipynb
+├── result/
+│   ├── clahe_preprocessing_comparison.png
+│   ├── structural_fault_diagnostics.png
+│   └── systems_benchmark_charts.png
+├── app.py
+├── requirements.txt
+└── README.md
