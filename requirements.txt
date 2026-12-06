@@ -1,0 +1,5 @@
+tensorflow>=2.16.0
+opencv-python-headless
+scikit-image
+numpy
+gradio>=5.0.0
